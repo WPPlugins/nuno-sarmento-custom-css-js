@@ -1,7 +1,7 @@
 <?php
 /*
 Plugin Name: Nuno Sarmento Custom CSS - JS
-Plugin URI: http://www.nuno-sarmento.com
+Plugin URI: https://en-gb.wordpress.org/plugins/nuno-sarmento-custom-css-js/
 Description: Nuno Sarmento Custom CSS - JS Simple plugin allows you to add custom CSS and Javascript to pages and posts.
 Version: 1.0.2
 Author: Nuno Morais Sarmento
