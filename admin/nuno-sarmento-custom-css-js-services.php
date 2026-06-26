@@ -31,20 +31,10 @@ class NUNO_SARMENTO_CCJ_Custom_Css_Js {
 
     public function nuno_sarmento_ccj_admin_menu() {
       // Add a page to manage this plugin's settings
-      add_menu_page(
-        'NS  CSS & JS',
-        'NS  CSS & JS',
-        'manage_options',
-        'tend-custom-css-js',
-        array($this, 'nuno_sarmento_ccj_dashboard'),
-        'dashicons-media-code', // icon_url
-  			22 // position
-      );
-
       add_submenu_page(
-        'tend-custom-css-js',
-        'Global Scripts',
-        'Global Scripts',
+        'themes.php',
+        'Custom CSS & JS',
+        'Custom CSS & JS',
         'manage_options',
         'tend-custom-css-js',
         array($this, 'nuno_sarmento_ccj_dashboard')
@@ -56,8 +46,8 @@ class NUNO_SARMENTO_CCJ_Custom_Css_Js {
         $this->save_meta_box_data();
         echo '<div class="updated notice">' . __('Settings saved.', 'tend-custom-css-js') . '</div>';
       }
-      echo "<h1>" . __('Nuno Sarmento Custom CSS - JS', 'tend-custom-css-js') . "</h1>";
-      echo "<p>" . __('Enter your custom Javascript and CSS that will be used on each page and post on your site.', 'tend-custom-css-js') . "</p>";
+      echo "<h1>" . __('Custom CSS - JS', 'tend-custom-css-js') . "</h1>";
+      echo "<h4><strong>" . __('If you want to apply CSS and Javascript code across the whole website you are in the right place, otherwise, if you want to add code in individual pages please look at the bottom of your page your post for the respective meta boxes (Custom CSS, External Javascripts, Custom Javascript).', 'tend-custom-css-js') . "</strong></h4>";
       echo '<form method="POST">';
       $this->meta_box_css();
       $this->meta_box_js_external();
@@ -106,11 +96,11 @@ class NUNO_SARMENTO_CCJ_Custom_Css_Js {
     }
 
     function meta_box_css($post = null) {
-      $this->add_meta_box('css', $post, __('Enter your custom CSS here (no need to add &lt;style&gt;&lt;/style&gt; )', 'tend-custom-css-js'));
+      $this->add_meta_box('css', $post, __('Enter your custom CSS here - no need to add &lt;style&gt;&lt;/style&gt; .', 'tend-custom-css-js'));
     }
 
     function meta_box_js($post = null) {
-      $this->add_meta_box('js', $post, __('Enter your custom javascript here (no need to add &lt;script&gt;&lt;/script&gt;)', 'tend-custom-css-js'));
+      $this->add_meta_box('js', $post, __('Enter your custom javascript here - no need to add &lt;script&gt;&lt;/script&gt;.', 'tend-custom-css-js'));
     }
 
     function meta_box_js_external($post = null) {
