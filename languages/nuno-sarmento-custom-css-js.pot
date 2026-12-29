@@ -1,38 +1,552 @@
-"Project-Id-Version: Nuno Sarmento Custom CSS - JS\n"
-"POT-Creation-Date: 2017-01-20 20:22+0000\n"
-"PO-Revision-Date: \n"
-"Language-Team: \n"
+# Copyright (C) 2026 Nuno Sarmento
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Nuno Sarmento Custom CSS - JS 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nuno-sarmento-custom-css-js\n"
+"POT-Creation-Date: 2026-12-29T00:00:00+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 1.8.11\n"
-"X-Poedit-Basepath: .\n"
-"X-Poedit-KeywordsList: _e;__\n"
-"Last-Translator: \n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"Language: en_GB\n"
-"X-Poedit-SearchPath-0: ..\n"
+"X-Domain: nuno-sarmento-custom-css-js\n"
 
-#: ../admin/nuno-sarmento-services.php:59
+#: admin/add-legacy-page.php:19 admin/add-legacy-page.php:19 admin/add-post-box.php:26 admin/render-header.php:29 admin/render-header.php:31 admin/render-legacy-page.php:15 assets/js/sidebar.js:154 includes/register-post-type.php:25
+msgid "Custom CSS & JS"
+msgstr ""
+
+#: admin/add-menu-pages.php:15 admin/add-menu-pages.php:15 admin/render-header.php:21 admin/render-overview-page.php:41 admin/render-settings-page.php:19
+msgid "Code on posts and pages"
+msgstr ""
+
+#: admin/add-menu-pages.php:16 admin/add-menu-pages.php:16 admin/render-header.php:22 admin/render-transfer-page.php:15
+msgid "Import and export"
+msgstr ""
+
+#: admin/add-menu-pages.php:17
+msgid "Custom CSS & JS settings"
+msgstr ""
+
+#: admin/add-menu-pages.php:17 admin/render-header.php:23 admin/render-settings-page.php:16
+msgid "Settings"
+msgstr ""
+
+#: admin/add-snippet-boxes.php:16 admin/render-overview-page.php:57 admin/render-snippet-code-box.php:25
+msgid "Code"
+msgstr ""
+
+#: admin/add-snippet-boxes.php:17 admin/render-overview-page.php:58
+msgid "Status"
+msgstr ""
+
+#: admin/add-snippet-boxes.php:18
+msgid "Where it runs"
+msgstr ""
+
+#: admin/filter-bulk-actions.php:23
+msgid "Switch on"
+msgstr ""
+
+#: admin/filter-bulk-actions.php:24
+msgid "Switch off"
+msgstr ""
+
+#. translators: %s: number of snippets.
+#: admin/filter-bulk-messages.php:17
+#, php-format
+msgid "%s snippet updated."
+msgid_plural "%s snippets updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of snippets.
+#: admin/filter-bulk-messages.php:19
+#, php-format
+msgid "%s snippet not updated, somebody is editing it."
+msgid_plural "%s snippets not updated, somebody is editing them."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of snippets.
+#: admin/filter-bulk-messages.php:21
+#, php-format
+msgid "%s snippet permanently deleted."
+msgid_plural "%s snippets permanently deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of snippets.
+#: admin/filter-bulk-messages.php:23
+#, php-format
+msgid "%s snippet moved to the bin."
+msgid_plural "%s snippets moved to the bin."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of snippets.
+#: admin/filter-bulk-messages.php:25
+#, php-format
+msgid "%s snippet restored from the bin."
+msgid_plural "%s snippets restored from the bin."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/filter-columns.php:16
+msgid "Name"
+msgstr ""
+
+#: admin/filter-columns.php:17 admin/filter-views.php:15 admin/render-snippet-status-box.php:20
+msgid "Active"
+msgstr ""
+
+#: admin/filter-columns.php:18 admin/render-snippet-code-box.php:19 assets/js/sidebar.js:161
+msgid "Type"
+msgstr ""
+
+#: admin/filter-columns.php:19 admin/render-snippet-settings-box.php:16
+msgid "Show on"
+msgstr ""
+
+#: admin/filter-columns.php:20
+msgid "Position"
+msgstr ""
+
+#: admin/filter-columns.php:21 admin/render-overview-page.php:59
+msgid "Last changed"
+msgstr ""
+
+#: admin/filter-row-actions.php:25
+msgid "Duplicate"
+msgstr ""
+
+#: admin/filter-title-placeholder.php:15
+msgid "Snippet name"
+msgstr ""
+
+#: admin/filter-updated-messages.php:14
+msgid "Snippet saved."
+msgstr ""
+
+#: admin/filter-updated-messages.php:15
+msgid "Snippet saved. It is switched off."
+msgstr ""
+
+#: admin/filter-updated-messages.php:24
+msgid "Snippet restored from a revision."
+msgstr ""
+
+#: admin/filter-views.php:16
+msgid "Inactive"
+msgstr ""
+
+#: admin/get-snippet-warnings.php:18
+msgid "No content types are chosen, so this snippet does not run anywhere."
+msgstr ""
+
+#: admin/get-snippet-warnings.php:22
+msgid "No post or page IDs are entered, so this snippet does not run anywhere."
+msgstr ""
+
+#: admin/handle-duplicate.php:18 admin/handle-toggle.php:18
+msgid "Sorry, you are not allowed to change snippets."
+msgstr ""
+
+#. translators: %s: name of the original snippet.
+#: admin/handle-duplicate.php:28
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#: admin/handle-export.php:16
+msgid "Sorry, you are not allowed to export snippets."
+msgstr ""
+
+#: admin/handle-import.php:16
+msgid "Sorry, you are not allowed to import snippets."
+msgstr ""
+
+#: admin/handle-settings.php:16
+msgid "Sorry, you are not allowed to change these settings."
+msgstr ""
+
+#. translators: %s: snippet name.
+#: admin/render-column.php:26
+#, php-format
+msgid "Switch off %s"
+msgstr ""
+
+#. translators: %s: snippet name.
+#: admin/render-column.php:28
+#, php-format
+msgid "Switch on %s"
+msgstr ""
+
+#: admin/render-header.php:20 includes/register-post-type.php:23 includes/register-post-type.php:26
+msgid "Snippets"
+msgstr ""
+
+#: admin/render-keyboard-hint.php:17 assets/js/sidebar.js:147
+msgid "The Tab key adds an indent in the code editor. To move on, press Esc and then Tab."
+msgstr ""
+
+#: admin/render-legacy-page.php:16
+msgid "Your existing code is still running, but your account can no longer change it. Since version 2.0, WordPress must allow you to add unfiltered HTML before you can edit custom code."
+msgstr ""
+
+#: admin/render-legacy-page.php:20
+msgid "On a multisite network, only super admins have that permission. Ask your network administrator to make the change."
+msgstr ""
+
+#: admin/render-legacy-page.php:22
+msgid "If DISALLOW_UNFILTERED_HTML is set in wp-config.php, remove it to manage your code here. Otherwise, ask whoever manages user roles on this site."
+msgstr ""
+
+#: admin/render-notice.php:19
+msgid "All custom code is switched off, because NUNO_SARMENTO_CCJ_DISABLE is set in wp-config.php."
+msgstr ""
+
+#: admin/render-notice.php:32
+msgid "Snippet switched on."
+msgstr ""
+
+#: admin/render-notice.php:33
+msgid "Snippet switched off."
+msgstr ""
+
+#: admin/render-notice.php:34
+msgid "Snippet duplicated. The copy is switched off."
+msgstr ""
+
+#: admin/render-notice.php:35
+msgid "WordPress could not save the snippet. Please try again."
+msgstr ""
+
+#: admin/render-notice.php:36
+msgid "Settings saved."
+msgstr ""
+
+#. translators: %d: number of snippets.
+#: admin/render-notice.php:41
+msgid "Choose a JSON file smaller than 2 MB, then import again."
+msgstr ""
+
+#: admin/render-notice.php:42
+msgid "That file has no snippets in it. Choose a JSON file exported from this plugin."
+msgstr ""
+
+#. translators: %d: number of snippets.
+#: admin/render-notice.php:38
+#, php-format
+msgid "%d snippet updated."
+msgid_plural "%d snippets updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of snippets.
+#: admin/render-notice.php:40
+#, php-format
+msgid "%d snippet imported. It is switched off until you check it."
+msgid_plural "%d snippets imported. They are switched off until you check them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/render-overview-page.php:42
+msgid "These posts and pages have their own code, added from the editor. Check that you recognise the authors: before version 2.0, anyone who could edit a post could add code to it."
+msgstr ""
+
+#: admin/render-overview-page.php:44
+msgid "Custom post types can have their own code too, once you turn them on."
+msgstr ""
+
+#: admin/render-overview-page.php:45
+msgid "Choose content types"
+msgstr ""
+
+#: admin/render-overview-page.php:48
+msgid "Nothing here yet. To add code to one post or page, open it in the editor and choose Custom CSS & JS."
+msgstr ""
+
+#: admin/render-overview-page.php:54
+msgid "Title"
+msgstr ""
+
+#: admin/render-overview-page.php:55
+msgid "Content type"
+msgstr ""
+
+#: admin/render-overview-page.php:56
+msgid "Author"
+msgstr ""
+
+#: admin/render-overview-page.php:66
+msgid "(no title)"
+msgstr ""
+
+#: admin/render-overview-page.php:89
+msgid "(not output: this content type is off in Settings)"
+msgstr ""
+
+#: admin/render-post-box.php:26 admin/render-snippet-code-box.php:28 assets/js/sidebar.js:149
+msgid "Enter one full URL per line, starting with https://."
+msgstr ""
+
+#: admin/render-post-box.php:28 admin/render-snippet-code-box.php:27 assets/js/sidebar.js:150
+msgid "Enter the code on its own, without style or script tags."
+msgstr ""
+
+#: admin/render-settings-page.php:20
+msgid "Choose the content types that can have their own code, including custom post types. Switching one off hides its code but does not delete it."
+msgstr ""
+
+#: admin/render-settings-page.php:34
+msgid "If you delete the plugin"
+msgstr ""
+
+#: admin/render-settings-page.php:37
+msgid "Also delete all snippets, settings and code added to posts, pages and other content. This cannot be undone."
+msgstr ""
+
+#: admin/render-settings-page.php:42
+msgid "Save settings"
+msgstr ""
+
+#: admin/render-settings-page.php:45
+msgid "If a snippet breaks your site"
+msgstr ""
+
+#: admin/render-settings-page.php:46
+msgid "Snippets never run in the WordPress admin, so you can always switch one off here. To turn off all custom code at once, add this line to wp-config.php:"
+msgstr ""
+
+#: admin/render-snippet-settings-box.php:19
+msgid "Content types"
+msgstr ""
+
+#: admin/render-snippet-settings-box.php:28
+msgid "Post or page IDs"
+msgstr ""
+
+#: admin/render-snippet-settings-box.php:30
+msgid "Separate IDs with commas. The ID is the number after \"post=\" in the address of the edit screen."
+msgstr ""
+
+#: admin/render-snippet-settings-box.php:33
+msgid "Position on the page"
+msgstr ""
+
+#: admin/render-snippet-settings-box.php:35
+msgid "A few older themes do not support the position after the opening body tag. If nothing appears there, use the header or footer."
+msgstr ""
+
+#: admin/render-snippet-settings-box.php:37
+msgid "Show to"
+msgstr ""
+
+#: admin/render-snippet-settings-box.php:40
+msgid "Script loading"
+msgstr ""
+
+#: admin/render-snippet-settings-box.php:43
+msgid "Priority"
+msgstr ""
+
+#: admin/render-snippet-settings-box.php:45
+msgid "Lower numbers are output first."
+msgstr ""
+
+#: admin/render-snippet-settings-box.php:50
+msgid "Also apply in the block editor"
+msgstr ""
+
+#: admin/render-snippet-settings-box.php:56
+msgid "Also apply on the login page"
+msgstr ""
+
+#: admin/render-snippet-status-box.php:22
+msgid "Active snippets go live as soon as you save."
+msgstr ""
+
+#: admin/render-snippet-status-box.php:24
+msgid "Save snippet"
+msgstr ""
+
+#: admin/render-snippet-status-box.php:26
+msgid "Move to bin"
+msgstr ""
+
+#: admin/render-transfer-page.php:18
+msgid "Export"
+msgstr ""
+
+#: admin/render-transfer-page.php:19
+msgid "Download every snippet, with its settings, as one JSON file. Code added to individual posts is not included."
+msgstr ""
+
+#: admin/render-transfer-page.php:22
+msgid "Export snippets"
+msgstr ""
+
+#: admin/render-transfer-page.php:25
+msgid "Import"
+msgstr ""
+
+#: admin/render-transfer-page.php:26
+msgid "Only import files you trust. Imported snippets stay switched off until you turn them on."
+msgstr ""
+
+#: admin/render-transfer-page.php:28
+msgid "JSON file"
+msgstr ""
+
+#: admin/render-transfer-page.php:33
+msgid "Import snippets"
+msgstr ""
+
+#: assets/js/sidebar.js:40 includes/get-code-warning.php:18
+msgid "Some lines are not full URLs. Each line must start with https:// and contain nothing else."
+msgstr ""
+
+#: assets/js/sidebar.js:47 includes/get-code-warning.php:21
+msgid "This includes HTML tags, so some of it may not work. Remove the tags, and add any files they load as an external script or stylesheet."
+msgstr ""
+
+#: assets/js/sidebar.js:181
+msgid "Open larger editor"
+msgstr ""
+
+#: assets/js/sidebar.js:183
+msgid "This code only runs on this page, and goes live when you save it."
+msgstr ""
+
+#: includes/get-choices.php:16
+msgid "CSS"
+msgstr ""
+
+#: includes/get-choices.php:17
+msgid "JavaScript"
+msgstr ""
+
+#: includes/get-choices.php:18
+msgid "External stylesheet"
+msgstr ""
+
+#: includes/get-choices.php:19
+msgid "External script"
+msgstr ""
+
+#: includes/get-choices.php:22
+msgid "Header"
+msgstr ""
+
+#: includes/get-choices.php:23
+msgid "After the opening body tag"
+msgstr ""
+
+#: includes/get-choices.php:24
+msgid "Footer"
+msgstr ""
+
+#: includes/get-choices.php:27
+msgid "Whole site"
+msgstr ""
+
+#: includes/get-choices.php:28
+msgid "Front page"
+msgstr ""
+
+#: includes/get-choices.php:29
+msgid "Chosen content types"
+msgstr ""
+
+#: includes/get-choices.php:30
+msgid "Chosen posts or pages"
+msgstr ""
+
+#: includes/get-choices.php:31
+msgid "Blog and archives"
+msgstr ""
+
+#: includes/get-choices.php:34
+msgid "Everyone"
+msgstr ""
+
+#: includes/get-choices.php:35
+msgid "Logged-in users"
+msgstr ""
+
+#: includes/get-choices.php:36
+msgid "Logged-out visitors"
+msgstr ""
+
+#: includes/get-choices.php:39
+msgid "Normal"
+msgstr ""
+
+#: includes/get-choices.php:40
+msgid "Defer"
+msgstr ""
+
+#: includes/get-choices.php:41
+msgid "Async"
+msgstr ""
+
+#: includes/migrate.php:38
+msgid "Site-wide CSS"
+msgstr ""
+
+#: includes/migrate.php:39
+msgid "Site-wide external scripts"
+msgstr ""
+
+#: includes/migrate.php:40
+msgid "Site-wide JavaScript"
+msgstr ""
+
+#: includes/register-post-type.php:24
+msgid "Snippet"
+msgstr ""
+
+#: includes/register-post-type.php:27 includes/register-post-type.php:28
+msgid "Add snippet"
+msgstr ""
+
+#: includes/register-post-type.php:29
+msgid "New snippet"
+msgstr ""
+
+#: includes/register-post-type.php:30
+msgid "Edit snippet"
+msgstr ""
+
+#: includes/register-post-type.php:31
+msgid "Search snippets"
+msgstr ""
+
+#: includes/register-post-type.php:32
+msgid "No snippets yet. Add one to get started."
+msgstr ""
+
+#: includes/register-post-type.php:33
+msgid "No snippets in the bin."
+msgstr ""
+
+#: includes/register-post-type.php:34
+msgid "Filter snippets list"
+msgstr ""
+
+#: includes/register-post-type.php:35
+msgid "Snippets list navigation"
+msgstr ""
+
+#: includes/register-post-type.php:36
+msgid "Snippets list"
+msgstr ""
+
+#. Plugin Name of the plugin
+#: nuno-sarmento-custom-css-js.php
 msgid "Nuno Sarmento Custom CSS - JS"
 msgstr ""
 
-#: ../admin/nuno-sarmento-services.php:60
-msgid "Enter your custom Javascript and CSS that will be used on each page and post on your site"
-msgstr ""
-
-#: ../admin/nuno-sarmento-services.php:65
-msgid "Save"
-msgstr ""
-
-#: ../admin/nuno-sarmento-services.php:109
-msgid "Enter your custom CSS here (no need to add <style></style> )"
-msgstr ""
-
-#: ../admin/nuno-sarmento-services.php:113
-msgid "Enter your custom javascript here (no need to add <script></script>)"
-msgstr ""
-
-#: ../admin/nuno-sarmento-services.php:117
-msgid "Add your external javascript url, one entry per line."
+#. Description of the plugin
+#: nuno-sarmento-custom-css-js.php
+msgid "Add custom CSS, JavaScript and external files to your whole site or to a single post, from a snippet library or the block editor sidebar."
 msgstr ""
